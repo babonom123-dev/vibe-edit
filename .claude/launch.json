@@ -1,0 +1,95 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "app_ui (데스크톱 UI 셸 - 챕터 12)",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["app_ui.py"],
+      "port": 0
+    },
+    {
+      "name": "preview (실시간 영상 미리보기 웹 서버)",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["preview_server.py"],
+      "port": 8765
+    },
+    {
+      "name": "test_multi (다중 오버레이 - 챕터 4, 자동 모드)",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["test_multi.py", "--auto"],
+      "port": 0
+    },
+    {
+      "name": "test_subtitle (텍스트 자막 - 챕터 5-A, 자동 모드)",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["test_subtitle.py", "--auto"],
+      "port": 0
+    },
+    {
+      "name": "test_audio (배경 오디오 - 챕터 5-B, 자동 모드)",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["test_audio.py", "--auto"],
+      "port": 0
+    },
+    {
+      "name": "test_trim (영상 구간 자르기 - 챕터 6, 자동 모드)",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["test_trim.py", "--auto"],
+      "port": 0
+    },
+    {
+      "name": "test_concat (영상 합치기 - 챕터 7, 자동 모드)",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["test_concat.py", "--auto"],
+      "port": 0
+    },
+    {
+      "name": "test_speed (속도 조절 - 챕터 8, 자동 모드)",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["test_speed.py", "--auto"],
+      "port": 0
+    },
+    {
+      "name": "test_transition (전환 효과 - 챕터 9, 자동 모드)",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["test_transition.py", "--auto"],
+      "port": 0
+    },
+    {
+      "name": "test_workflow (워크플로우 체이닝 - 챕터 11, 자동 모드)",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["test_workflow.py", "--auto"],
+      "port": 0
+    },
+    {
+      "name": "test_full (통합 파이프라인 - 기본 명령어)",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["test_full.py", "1분10초부터 1분50초까지 logo.png 좌측하단"],
+      "port": 0
+    },
+    {
+      "name": "test_parser (파서 단위 테스트 - 8개 케이스)",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["test_parser.py"],
+      "port": 0
+    },
+    {
+      "name": "test_providers (프로바이더 진단/개별 호출 비교)",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["test_providers.py"],
+      "port": 0
+    },
+    {
+      "name": "test (editor_engine 단위 테스트 - FFmpeg 검증)",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["test.py"],
+      "port": 0
+    },
+    {
+      "name": "ai_parser 단독 (기본 명령어 파싱)",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["ai_parser.py", "1분10초부터 1분50초까지 logo.png 좌측하단"],
+      "port": 0
+    }
+  ]
+}

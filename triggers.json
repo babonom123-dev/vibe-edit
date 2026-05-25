@@ -1,0 +1,14 @@
+{
+  "triggers": [
+    {
+      "keyword": "인트로",
+      "command": "0초부터 10초까지 잘라줘",
+      "hotkey": "ctrl+alt+i"
+    },
+    {
+      "keyword": "하이라이트",
+      "command": "30초부터 1분까지 자르고 1.5배속으로",
+      "hotkey": "ctrl+alt+h"
+    }
+  ]
+}
